@@ -145,6 +145,5 @@ Click2Cure/
 
 ---
 
-## 🧾 License & Credits
-This project is licensed under the **MIT License**.  
+## 🧾 Credits
 Developed and maintained by **Shibaji Dhibar (God-Of-Diablo)**.  
