@@ -67,6 +67,16 @@ npm install
   ```bash
   npm start
   ```
+  
+### 4. To Run the project Locally 
+- **Frontend:**
+  ```bash
+  npm run dev
+  ```
+- **Backend:**
+  ```bash
+  npm start
+  ```
 
 ---
 
