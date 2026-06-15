@@ -70,11 +70,9 @@ npm install
   
 ### 4. To Run the project Locally 
 change this lines in
-- **
-- ```bash
+- **```bash
   frontend/.env
-  ```
-- :**
+  ``` :**
   ```code
   VITE_BACKEND_URL = 'http://localhost:4000'
   ```
